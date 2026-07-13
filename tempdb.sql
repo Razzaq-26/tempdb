@@ -63,7 +63,7 @@ FROM sys.dm_db_file_space_usage
 FROM tempdb.sys.database_files;
 
 
---check hte size of the database
+--check the size of the database
 
 EXEC sp_spaceused;
 
